@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blanca — Content Creator Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #0e0e0e;
+    color: #f0ece4;
+    min-height: 100vh;
+  }
+
+  header {
+    padding: 80px 40px 60px;
+    max-width: 860px;
+    margin: 0 auto;
+    border-bottom: 0.5px solid #2a2a2a;
+  }
+
+  .tag {
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 8vw, 88px);
+    font-weight: 700;
+    line-height: 1.05;
+    color: #f0ece4;
+    margin-bottom: 24px;
+  }
+
+  h1 span {
+    color: #c9a96e;
+  }
+
+  .bio {
+    font-size: 16px;
+    color: #999;
+    line-height: 1.75;
+    max-width: 520px;
+    font-weight: 300;
+  }
+
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 28px;
+  }
+
+  .badge {
+    font-size: 12px;
+    padding: 6px 14px;
+    border: 0.5px solid #333;
+    border-radius: 40px;
+    color: #bbb;
+    letter-spacing: 0.04em;
+  }
+
+  section {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 60px 40px;
+  }
+
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #555;
+    margin-bottom: 32px;
+  }
+
+  .channels-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
+
+  .channel-card {
+    background: #161616;
+    border: 0.5px solid #222;
+    border-radius: 16px;
+    padding: 28px;
+    text-decoration: none;
+    display: block;
+    transition: border-color 0.2s, background 0.2s;
+  }
+
+  .channel-card:hover {
+    border-color: #c9a96e;
+    background: #1a1810;
+  }
+
+  .channel-card.tiktok:hover {
+    border-color: #69c9d0;
+    background: #101a1a;
+  }
+
+  .platform-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    font-size: 18px;
+  }
+
+  .yt-icon { background: #1e1010; }
+  .tt-icon { background: #101919; }
+
+  .channel-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: #f0ece4;
+    margin-bottom: 6px;
+  }
+
+  .channel-handle {
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 14px;
+    font-weight: 300;
+  }
+
+  .channel-desc {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.65;
+  }
+
+  .channel-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 18px;
+    font-size: 12px;
+    color: #c9a96e;
+    text-decoration: none;
+    letter-spacing: 0.04em;
+  }
+
+  .tiktok .channel-link { color: #69c9d0; }
+
+  .divider {
+    border: none;
+    border-top: 0.5px solid #1e1e1e;
+  }
+
+  .philosophy {
+    background: #131313;
+    border: 0.5px solid #1e1e1e;
+    border-radius: 16px;
+    padding: 36px;
+  }
+
+  .philosophy p {
+    font-size: 15px;
+    color: #888;
+    line-height: 1.85;
+    font-weight: 300;
+  }
+
+  .philosophy p strong {
+    color: #c9a96e;
+    font-weight: 500;
+  }
+
+  footer {
+    text-align: center;
+    padding: 40px;
+    font-size: 12px;
+    color: #333;
+    border-top: 0.5px solid #1a1a1a;
+  }
+
+  @media (max-width: 600px) {
+    header, section { padding-left: 24px; padding-right: 24px; }
+    h1 { font-size: 44px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <p class="tag">Content Creator &amp; Video Editor</p>
+  <h1>Blanca<span>.</span></h1>
+  <p class="bio">Self-taught creator building multi-niche content across YouTube and TikTok — using free tools, creative resourcefulness, and a genuine drive to grow. Exploring automation, affiliate marketing, and visual storytelling.</p>
+  <div class="badges">
+    <span class="badge">Video Editing</span>
+    <span class="badge">Faceless Content</span>
+    <span class="badge">Affiliate Marketing</span>
+    <span class="badge">Automation</span>
+    <span class="badge">AI Storytelling</span>
+    <span class="badge">Multi-niche</span>
+  </div>
+</header>
+
+<section>
+  <p class="section-label">YouTube Channels</p>
+  <div class="channels-grid">
+
+    <a href="https://www.youtube.com/@egoista.un0" target="_blank" class="channel-card">
+      <div class="platform-icon yt-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#ff4444"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      </div>
+      <p class="channel-name">Egoista</p>
+      <p class="channel-handle">@egoista.un0</p>
+      <p class="channel-desc">Personal creative channel exploring unique storytelling and original content.</p>
+      <span class="channel-link">Visit channel →</span>
+    </a>
+
+    <a href="https://www.youtube.com/@clicknthink" target="_blank" class="channel-card">
+      <div class="platform-icon yt-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#ff4444"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      </div>
+      <p class="channel-name">Click N Think</p>
+      <p class="channel-handle">@clicknthink</p>
+      <p class="channel-desc">Thought-provoking content designed to make viewers stop, click, and think.</p>
+      <span class="channel-link">Visit channel →</span>
+    </a>
+
+    <a href="https://www.youtube.com/@anistory_ai" target="_blank" class="channel-card">
+      <div class="platform-icon yt-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#ff4444"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      </div>
+      <p class="channel-name">Anistory AI</p>
+      <p class="channel-handle">@anistory_ai</p>
+      <p class="channel-desc">AI-assisted animated storytelling — visuals generated with free tools, focused on narrative and emotion.</p>
+      <span class="channel-link">Visit channel →</span>
+    </a>
+
+    <a href="https://www.youtube.com/@rankscapital" target="_blank" class="channel-card">
+      <div class="platform-icon yt-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#ff4444"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      </div>
+      <p class="channel-name">Ranks Capital</p>
+      <p class="channel-handle">@rankscapital</p>
+      <p class="channel-desc">Finance and growth-focused content exploring rankings, capital, and side income strategies.</p>
+      <span class="channel-link">Visit channel →</span>
+    </a>
+
+  </div>
+</section>
+
+<hr class="divider">
+
+<section>
+  <p class="section-label">TikTok</p>
+  <div class="channels-grid">
+    <a href="https://www.tiktok.com/@evdeals" target="_blank" class="channel-card tiktok">
+      <div class="platform-icon tt-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#69c9d0"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.19 8.19 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"/></svg>
+      </div>
+      <p class="channel-name">EV Deals</p>
+      <p class="channel-handle">@evdeals</p>
+      <p class="channel-desc">Affiliate content showcasing deals and products — building a side income stream through TikTok.</p>
+      <span class="channel-link">Visit profile →</span>
+    </a>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section>
+  <p class="section-label">Approach</p>
+  <div class="philosophy">
+    <p>All content is built with <strong>free tools only</strong> — no budget, just finding ways to produce real output. Currently exploring different niches and automation workflows independently, while running affiliate marketing as a side income stream. Work is work — every project is a chance to improve, learn, and be consistent.</p>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Blanca — Content Creator Portfolio
+</footer>
+
+</body>
+</html>
